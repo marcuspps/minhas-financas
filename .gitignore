@@ -1,0 +1,18 @@
+# Backend
+backend/db.sqlite3
+backend/__pycache__/
+backend/*.pyc
+backend/staticfiles/
+backend/staticfiles_build/
+backend/.env
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# General
+.DS_Store
+*.log
+docker-compose.override.yml
